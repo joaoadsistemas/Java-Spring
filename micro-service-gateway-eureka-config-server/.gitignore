@@ -1,0 +1,261 @@
+# Compiled class file
+*.class
+
+# Log file
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files #
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+hs_err_pid*
+replay_pid*
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle
+**/build/
+!src/**/build/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+.gradletasknamecache
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+# Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# Spring Boot
+spring-boot-*.log
+
+# Application logs
+logs/
+application*.log
+*.log.*
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Docker
+docker-compose.override.yml
+
+# Keycloak (if running locally)
+keycloak-data/
+
+# MongoDB data
+mongodb-data/
+data/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store?
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE specific files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Application specific
+application-local.properties
+application-dev.properties
+application-test.properties
+
+# Security files (should never be committed)
+*.pem
+*.key
+*.crt
+keystore.jks
+*.p12
+*.pfx
+
+# Configuration with secrets
+application-secret.properties
+*-secret.yml
+*-secret.yaml
+
+# Logs and monitoring
+logs/
+*.log.*
+monitoring/
+
+# Cache
+.cache/
+.cache-loader/
+
+# Build artifacts
+build/
+dist/
+target/
+out/
+
+# Testing
+test-results/
+coverage/
+*.lcov
+
+# Documentation build
+docs/build/
+docs/_build/
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Node.js (if using frontend tools)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# React/Next.js (if using frontend)
+.next/
+build/
+
+# Microservices specific
+# Service instance data
+service-instances/
+discovery-data/
+
+# Health check artifacts
+health-checks/
+actuator-dumps/
+
+# Configuration overrides
+config-overrides/
+local-config/
+
+# JFR (Java Flight Recorder)
+*.jfr
+
+# Heap dumps
+*.hprof
+heapdump.*
+
+# Thread dumps
+*.tdump
+thread-dump.*
+
+# GC logs
+gc*.log
+*.gclog
+
+# JMX data
+jmx-data/
+
+# Performance monitoring
+perf-data/
+profiling-data/
+
+# Temporary service ports
+dynamic-ports/
+
+# Eureka data
+eureka-data/
+registry-backup/
+
+# Config server cache
+config-cache/
+property-sources-cache/
+
+# Gateway routes cache
+gateway-routes-cache/
+
+# OAuth2 token cache
+oauth2-cache/
+token-cache/
+
+# Session data
+sessions/
+session-data/
+
+# Temporary upload directories
+uploads/
+temp-uploads/
+
+# Backup and restore data
+backups/
+restore-points/
